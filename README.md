@@ -1,7 +1,7 @@
 - 👋 Hi, I’m @Rasleen-kaur
 - 👀 I’m interested in learning.
-- 📚 I’m currently learning BTECH in Computer Science (Btech 2nd year)
-- 💞️ I’m looking to collaborate on data analytics
+- 📚 I’m currently pursuing M.TECH in Computer Science (M.Tech 2nd year)
+- 💞️ I’m looking to collaborate on data analytics , data science and AI
 - 📫 How to reach me -  rasleenk15@gmail.com 
 
 <!---
